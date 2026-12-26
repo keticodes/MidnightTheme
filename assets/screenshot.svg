@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="JetBrains Mono, Menlo, monospace" font-size="15">
+  <rect width="1000" height="600" fill="#0D1015"/>
+  <!-- Title bar -->
+  <circle cx="26" cy="24" r="6" fill="#FF6B6B"/><circle cx="46" cy="24" r="6" fill="#F5C451"/><circle cx="66" cy="24" r="6" fill="#4FD58A"/>
+  <text x="500" y="29" fill="#797D93" text-anchor="middle" font-size="13">MidnightTheme — Greeter.kt</text>
+  <!-- Project island -->
+  <rect x="12" y="46" width="230" height="542" rx="12" fill="#11151C"/>
+  <text x="28" y="76" fill="#B7BEDA" font-size="13">Project</text>
+  <text x="28" y="106" fill="#CCD4F1" font-size="13">▾ MidnightTheme</text>
+  <text x="46" y="130" fill="#CCD4F1" font-size="13">▾ src</text>
+  <rect x="38" y="144" width="196" height="24" rx="6" fill="#1E3460"/>
+  <text x="64" y="161" fill="#E4EAFF" font-size="13">Greeter.kt</text>
+  <text x="64" y="185" fill="#CCD4F1" font-size="13">Main.kt</text>
+  <text x="46" y="209" fill="#CCD4F1" font-size="13">▸ build</text>
+  <!-- Editor island -->
+  <rect x="254" y="46" width="734" height="542" rx="12" fill="#11151C"/>
+  <rect x="254" y="46" width="734" height="36" rx="12" fill="#14181F"/>
+  <text x="278" y="69" fill="#E4EAFF" font-size="13">Greeter.kt</text>
+  <rect x="274" y="78" width="80" height="3" fill="#538AF9"/>
+  <!-- Line numbers -->
+  <g fill="#56575B" font-size="14" text-anchor="end">
+    <text x="296" y="118">1</text><text x="296" y="142">2</text><text x="296" y="166">3</text>
+    <text x="296" y="190">4</text><text x="296" y="214">5</text><text x="296" y="238">6</text>
+    <text x="296" y="262">7</text><text x="296" y="286">8</text><text x="296" y="310">9</text>
+  </g>
+  <rect x="254" y="200" width="734" height="24" fill="#1D222A"/>
+  <!-- Code -->
+  <g style="white-space:pre">
+    <text x="316" y="118"><tspan fill="#797D93" font-style="italic">// Say hello when the sun goes down</tspan></text>
+    <text x="316" y="142"><tspan fill="#C6A0F6">class </tspan><tspan fill="#F0D48A">Greeter</tspan><tspan fill="#E4EAFF">(</tspan><tspan fill="#C6A0F6">private val </tspan><tspan fill="#E4EAFF">name: </tspan><tspan fill="#F0D48A">String</tspan><tspan fill="#E4EAFF">) {</tspan></text>
+    <text x="316" y="166"><tspan fill="#E4EAFF">&#160;&#160;&#160;&#160;</tspan><tspan fill="#C6A0F6">fun </tspan><tspan fill="#71A1FE">greet</tspan><tspan fill="#E4EAFF">(hour: </tspan><tspan fill="#F0D48A">Int</tspan><tspan fill="#E4EAFF">): </tspan><tspan fill="#F0D48A">String </tspan><tspan fill="#E4EAFF">{</tspan></text>
+    <text x="316" y="190"><tspan fill="#E4EAFF">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#C6A0F6">val </tspan><tspan fill="#E4EAFF">period = </tspan><tspan fill="#C6A0F6">if </tspan><tspan fill="#E4EAFF">(hour &gt;= </tspan><tspan fill="#F5A97F">18</tspan><tspan fill="#E4EAFF">) </tspan><tspan fill="#A6DA95">"evening"</tspan></text>
+    <text x="316" y="214"><tspan fill="#E4EAFF">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#C6A0F6">else </tspan><tspan fill="#A6DA95">"day"</tspan></text>
+    <text x="316" y="238"><tspan fill="#E4EAFF">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#C6A0F6">return </tspan><tspan fill="#A6DA95">"Good $period, $name!"</tspan></text>
+    <text x="316" y="262"><tspan fill="#E4EAFF">&#160;&#160;&#160;&#160;}</tspan></text>
+    <text x="316" y="286"><tspan fill="#E4EAFF">}</tspan></text>
+  </g>
+  <!-- Terminal -->
+  <rect x="254" y="400" width="734" height="188" rx="12" fill="#0F1217"/>
+  <text x="278" y="428" fill="#B7BEDA" font-size="13">Run</text>
+  <text x="278" y="458" fill="#797D93">$ ./gradlew run</text>
+  <text x="278" y="482" fill="#A6DA95">Good evening, Midnight!</text>
+  <text x="278" y="506" fill="#71A1FE">BUILD SUCCESSFUL in 2s</text>
+</svg>
